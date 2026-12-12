@@ -1,0 +1,13 @@
+{
+    "run": "adam_lr0.0001_bs16_ep10",
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "batch_size": 16,
+    "epochs": 10,
+    "best_epoch": 8,
+    "best_val_accuracy": 0.9953051643192489,
+    "val_loss_at_best": 0.017160522579543556,
+    "final_train_accuracy": 0.9912498521934492,
+    "final_val_accuracy": 0.9917149958574979,
+    "train_time_min": 3.369152863820394
+}

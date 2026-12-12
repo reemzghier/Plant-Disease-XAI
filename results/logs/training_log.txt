@@ -1,0 +1,69 @@
+
+=== adam_lr0.001_bs32 | optimizer=Adam, lr=0.001, batch_size=32, epochs=5 ===
+Epoch 1/5 | train loss 0.3894, acc 87.13% | val loss 0.5142, acc 85.34%  <- best
+Epoch 2/5 | train loss 0.1905, acc 93.54% | val loss 0.2189, acc 92.43%  <- best
+Epoch 3/5 | train loss 0.1418, acc 95.05% | val loss 0.4601, acc 88.82%
+Epoch 4/5 | train loss 0.1286, acc 95.75% | val loss 0.2957, acc 91.96%
+Epoch 5/5 | train loss 0.1122, acc 96.22% | val loss 0.0883, acc 96.99%  <- best
+Best val accuracy 96.99% at epoch 5
+
+=== adam_lr0.0001_bs32 | optimizer=Adam, lr=0.0001, batch_size=32, epochs=5 ===
+Epoch 1/5 | train loss 0.2570, acc 92.83% | val loss 0.0639, acc 97.87%  <- best
+Epoch 2/5 | train loss 0.0721, acc 97.74% | val loss 0.0335, acc 98.90%  <- best
+Epoch 3/5 | train loss 0.0450, acc 98.62% | val loss 0.0451, acc 98.45%
+Epoch 4/5 | train loss 0.0376, acc 98.75% | val loss 0.0359, acc 98.78%
+Epoch 5/5 | train loss 0.0342, acc 98.85% | val loss 0.0251, acc 98.95%  <- best
+Best val accuracy 98.95% at epoch 5
+
+=== adam_lr1e-05_bs32 | optimizer=Adam, lr=1e-05, batch_size=32, epochs=5 ===
+Epoch 1/5 | train loss 0.9812, acc 76.30% | val loss 0.3190, acc 93.34%  <- best
+Epoch 2/5 | train loss 0.2621, acc 93.92% | val loss 0.1468, acc 96.52%  <- best
+Epoch 3/5 | train loss 0.1500, acc 96.38% | val loss 0.0867, acc 97.96%  <- best
+Epoch 4/5 | train loss 0.1026, acc 97.56% | val loss 0.0662, acc 98.40%  <- best
+Epoch 5/5 | train loss 0.0795, acc 97.99% | val loss 0.0574, acc 98.48%  <- best
+Best val accuracy 98.48% at epoch 5
+
+=== adam_lr0.0001_bs16 | optimizer=Adam, lr=0.0001, batch_size=16, epochs=5 ===
+Epoch 1/5 | train loss 0.2638, acc 92.36% | val loss 0.1091, acc 96.35%  <- best
+Epoch 2/5 | train loss 0.0949, acc 96.97% | val loss 0.0446, acc 98.70%  <- best
+Epoch 3/5 | train loss 0.0701, acc 97.84% | val loss 0.0319, acc 98.98%  <- best
+Epoch 4/5 | train loss 0.0531, acc 98.34% | val loss 0.0567, acc 98.09%
+Epoch 5/5 | train loss 0.0467, acc 98.52% | val loss 0.0199, acc 99.39%  <- best
+Best val accuracy 99.39% at epoch 5
+
+=== adam_lr0.0001_bs64 | optimizer=Adam, lr=0.0001, batch_size=64, epochs=5 ===
+Epoch 1/5 | train loss 0.2906, acc 92.44% | val loss 0.0767, acc 97.54%  <- best
+Epoch 2/5 | train loss 0.0585, acc 98.23% | val loss 0.0502, acc 98.23%  <- best
+Epoch 3/5 | train loss 0.0308, acc 99.11% | val loss 0.0357, acc 98.87%  <- best
+Epoch 4/5 | train loss 0.0278, acc 99.14% | val loss 0.0441, acc 98.43%
+Epoch 5/5 | train loss 0.0250, acc 99.27% | val loss 0.0441, acc 98.48%
+Best val accuracy 98.87% at epoch 3
+
+=== adamw_lr0.0001_bs32 | optimizer=AdamW, lr=0.0001, batch_size=32, epochs=5 ===
+Epoch 1/5 | train loss 0.2570, acc 92.83% | val loss 0.0639, acc 97.87%  <- best
+Epoch 2/5 | train loss 0.0721, acc 97.74% | val loss 0.0335, acc 98.90%  <- best
+Epoch 3/5 | train loss 0.0450, acc 98.62% | val loss 0.0451, acc 98.45%
+Epoch 4/5 | train loss 0.0376, acc 98.75% | val loss 0.0359, acc 98.78%
+Epoch 5/5 | train loss 0.0342, acc 98.85% | val loss 0.0251, acc 98.95%  <- best
+Best val accuracy 98.95% at epoch 5
+
+=== sgd_lr0.01_bs32 | optimizer=SGD, lr=0.01, batch_size=32, epochs=5 ===
+Epoch 1/5 | train loss 0.3284, acc 89.36% | val loss 0.1484, acc 94.84%  <- best
+Epoch 2/5 | train loss 0.0993, acc 96.59% | val loss 0.1170, acc 96.27%  <- best
+Epoch 3/5 | train loss 0.0609, acc 97.88% | val loss 0.0601, acc 97.79%  <- best
+Epoch 4/5 | train loss 0.0501, acc 98.34% | val loss 0.0481, acc 98.43%  <- best
+Epoch 5/5 | train loss 0.0406, acc 98.70% | val loss 0.0815, acc 97.38%
+Best val accuracy 98.43% at epoch 4
+
+=== adam_lr0.0001_bs16_ep10 | optimizer=Adam, lr=0.0001, batch_size=16, epochs=10 ===
+Epoch 1/10 | train loss 0.2638, acc 92.36% | val loss 0.1091, acc 96.35%  <- best
+Epoch 2/10 | train loss 0.0949, acc 96.97% | val loss 0.0446, acc 98.70%  <- best
+Epoch 3/10 | train loss 0.0701, acc 97.84% | val loss 0.0319, acc 98.98%  <- best
+Epoch 4/10 | train loss 0.0531, acc 98.34% | val loss 0.0567, acc 98.09%
+Epoch 5/10 | train loss 0.0467, acc 98.52% | val loss 0.0199, acc 99.39%  <- best
+Epoch 6/10 | train loss 0.0449, acc 98.63% | val loss 0.0273, acc 99.25%
+Epoch 7/10 | train loss 0.0347, acc 98.93% | val loss 0.0560, acc 98.34%
+Epoch 8/10 | train loss 0.0375, acc 98.87% | val loss 0.0172, acc 99.53%  <- best
+Epoch 9/10 | train loss 0.0331, acc 98.95% | val loss 0.0391, acc 98.70%
+Epoch 10/10 | train loss 0.0250, acc 99.12% | val loss 0.0219, acc 99.17%
+Best val accuracy 99.53% at epoch 8

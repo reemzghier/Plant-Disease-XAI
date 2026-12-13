@@ -1,0 +1,3 @@
+correct,leaf_energy (all),peak_on_leaf (all),"lesion_lift (diseased, median)",peak_on_lesion (diseased),images
+misclassified,0.6701571270823479,0.975,1.2626090069671176,0.28205128205128205,40
+correct,0.7001702875244191,0.9614740368509213,1.1935146781312658,0.28,3582

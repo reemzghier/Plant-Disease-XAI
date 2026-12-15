@@ -1,0 +1,18 @@
+class,train_images,recall_baseline,recall_weighted,change
+Potato___healthy,106,0.9565,1.0,0.0435
+Tomato___Tomato_mosaic_virus,261,1.0,1.0,0.0
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,359,0.9221,0.974,0.0519
+Tomato___Leaf_Mold,666,0.979,1.0,0.021
+Corn_(maize)___Northern_Leaf_Blight,690,0.9459,0.973,0.0271
+Tomato___Early_blight,700,0.9867,0.9933,0.0066
+Potato___Late_blight,700,0.9867,0.9733,-0.0134
+Potato___Early_blight,700,1.0,1.0,0.0
+Corn_(maize)___healthy,813,1.0,1.0,0.0
+Corn_(maize)___Common_rust_,834,1.0,1.0,0.0
+Tomato___Target_Spot,983,1.0,0.9953,-0.0047
+Tomato___healthy,1114,1.0,1.0,0.0
+Tomato___Spider_mites Two-spotted_spider_mite,1173,0.992,1.0,0.008
+Tomato___Septoria_leaf_spot,1240,0.9887,0.9887,0.0
+Tomato___Late_blight,1336,0.9859,0.9682,-0.0177
+Tomato___Bacterial_spot,1489,0.9812,0.9906,0.0094
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,3750,1.0,0.995,-0.005

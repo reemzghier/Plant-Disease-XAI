@@ -1,0 +1,3 @@
+experiment,best_epoch,val_accuracy,val_loss,macro_f1,errors,recall_Potato_healthy,recall_Tomato_mosaic,recall_Cercospora
+Baseline,4,0.9925434962717481,0.025625283908442556,0.987382810127724,27,1.0,1.0,0.9090909090909091
+WeightedRandomSampler,5,0.9908864954432477,0.02800794023746772,0.9886472307715172,33,1.0,1.0,0.935064935064935

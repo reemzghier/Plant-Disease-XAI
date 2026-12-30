@@ -1,4 +1,4 @@
-# Milestone 3: Explainability (Person C)
+# Milestone 3: Explainability
 
 Grad-CAM analysis of the **final model** (class-balanced ResNet18, `results/best_resnet18.pth`, SHA-256 starts with `123f7e6b`) on all 3,622 test images. The model reproduces the reported 99.03% test accuracy (35 errors) before any analysis is run.
 

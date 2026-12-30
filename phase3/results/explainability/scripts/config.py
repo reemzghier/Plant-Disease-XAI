@@ -1,4 +1,4 @@
-"""Paths for the Milestone 3 explainability scripts (Person C).
+"""Paths for the Milestone 3 explainability scripts.
 
 Expected project layout (the team repository):
     <PROJECT_DIR>/data/              test.csv, class_mapping.json and the images

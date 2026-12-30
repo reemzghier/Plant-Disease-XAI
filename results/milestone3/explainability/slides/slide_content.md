@@ -29,10 +29,10 @@ Optional backup slide: `gradcam_correct_corn.png`, `gradcam_correct_tomato.png`,
 **Figures:** `background_test_results.png` (top), `background_test_examples.png` (bottom or as a second slide; show the first 4 rows only if space is short).
 
 **Bullets:**
-- All common rust photos have a black background; all other classes have grey ones
+- All common rust photos have a black background; other classes are almost all grey (exception: 21 tomato late blight photos, all classified correctly)
 - Common rust: Grad-CAM peaks on the leaf in only 66% of images (at least 90% for every other class)
 - Replace the black background with grey: recall falls from 98.9% to 67.6% (15.1% with a tighter mask)
-- Give northern leaf blight and Cercospora leaves a black background: 39.3% become "common rust"; the grey control changes nothing
+- Give northern leaf blight and Cercospora leaves a black background: 39.3% become "common rust"; with a light grey control, none do
 - 99% accuracy hides this; field photos with natural backgrounds could fail
 
 **Speaker note:** Accuracy looked perfect for common rust, but the explanation did not: the heat lay on the dark edges instead of the pustules. We tested it directly by swapping the background in both directions. Fix: remove or randomise the background during training.
@@ -41,15 +41,15 @@ Optional backup slide: `gradcam_correct_corn.png`, `gradcam_correct_tomato.png`,
 
 ## Slide 3: Where and why the model fails
 
-**Title:** 35 errors: the model looks at the right region but reads it differently
+**Title:** 35 errors: the model looks at the leaf but confuses similar diseases
 
 **Figures:** `gradcam_early_blight_vs_target_spot.png` (main). All 35 errors: `gradcam_errors_1.png` to `gradcam_errors_4.png` (backup).
 
 **Bullets:**
-- 34 of 35 errors are between diseases of the same crop
+- 34 of 35 errors are between classes of the same crop
 - Heatmaps are as leaf-focused as for correct predictions (0.69 vs 0.69 of heat on the leaf)
-- Tomato early blight to target spot (10): all from photos 7681 to 7846; same leaf area highlighted, small lesions
+- Tomato early blight to target spot (10): all from photos 7681 to 7846; mostly small lesions; in at least 3, the heat for the wrong class misses the visible lesion
 - Cercospora to northern leaf blight (4): heat lies on large merged streaks that look like blight lesions
 - Only diseased-to-healthy error: a tomato late blight leaf with no visible lesion, predicted with 99.9% confidence
 
-**Speaker note:** The errors are not caused by the model looking away from the leaf. For several of them the heatmaps for the predicted and the true class cover the same area, which points to genuinely similar symptoms or to one photo session rather than a model bug.
+**Speaker note:** In general, the errors are not caused by the model looking away from the leaf (one septoria image is an exception). In some of them the heatmaps for the predicted and the true class cover the same area, which suggests similar symptoms. In others the true class heat is on the visible lesion, but the wrong class wins using a different part of the leaf. All ten early blight to target spot errors come from one photo series.

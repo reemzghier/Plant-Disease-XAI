@@ -5,7 +5,6 @@ Grad-CAM analysis of the **final model** (class-balanced ResNet18, `results/best
 ## Contents
 | Folder / file | What it is |
 |---|---|
-| `report/PersonC_Explainability_Report.docx` | Report section (about 1.5 pages) |
 | `figs/` | All figures (see below) |
 | `*.csv` | All numbers behind the report (see below) |
 | `scripts/` | Code that produces everything (see "How to run") |

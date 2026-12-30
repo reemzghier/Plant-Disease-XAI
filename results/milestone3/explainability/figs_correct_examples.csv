@@ -1,0 +1,18 @@
+class,idx,path,conf
+Tomato: Bacterial spot,1880,test/Tomato___Bacterial_spot/d43a87b6-6745-4f6a-a1fb-1dec046089a2___UF.GRC_BS_Lab Leaf 0236.JPG,0.9995081424713136
+Tomato: Early blight,1058,test/Tomato___Early_blight/bbd73cdc-a2e5-4740-9a66-7e59d0416f25___RS_Erly.B 7502.JPG,0.9997711777687072
+Tomato: Late blight,1592,test/Tomato___Late_blight/26480c44-e0f2-4ab7-a6a9-919d532ecfd5___RS_Late.B 5037.JPG,0.9985215067863464
+Tomato: Leaf Mold,1737,test/Tomato___Leaf_Mold/08cdd6ec-9dd7-4fc2-a255-11a70adaffd4___Crnl_L.Mold 9177.JPG,0.999990701675415
+Tomato: Septoria leaf spot,3526,test/Tomato___Septoria_leaf_spot/b634ad06-3f68-47c5-bc70-01c2c690be27___Matt.S_CG 7488.JPG,0.9999923706054688
+Tomato: Spider mites Two-spotted spider mite,2766,test/Tomato___Spider_mites Two-spotted_spider_mite/af169c79-1e80-4022-a1e2-409e6a800fbd___Com.G_SpM_FL 8791.JPG,0.999993085861206
+Tomato: Target Spot,1602,test/Tomato___Target_Spot/8ec26e59-70dc-4eff-a1bb-3381a9b56d96___Com.G_TgS_FL 9992.JPG,0.99998939037323
+Tomato: Tomato Yellow Leaf Curl Virus,28,test/Tomato___Tomato_Yellow_Leaf_Curl_Virus/321df6d9-e75b-45b7-bc40-133b248c58ed___YLCV_GCREC 2803.JPG,0.9998346567153932
+Tomato: Tomato mosaic virus,1291,test/Tomato___Tomato_mosaic_virus/6e36029a-1c73-49e6-80b9-5e5cf12f43c1___PSU_CG 2217.JPG,0.9994335770606996
+Tomato: healthy,304,test/Tomato___healthy/a05f8f2d-6ac6-45d8-b7ad-394bbda892fc___RS_HL 0613.JPG,0.9999997615814208
+Potato: Early blight,1013,test/Potato___Early_blight/9e506566-6697-4444-a2f3-a3931d34bbf3___RS_Early.B 6899.JPG,0.9999496936798096
+Potato: Late blight,2098,test/Potato___Late_blight/eb34280e-0cfb-4166-a9b8-a15892c9ff5c___RS_LB 4450.JPG,0.9628638029098512
+Potato: healthy,854,test/Potato___healthy/9c620128-2872-4bbb-bc14-d5b785242cf6___RS_HL 1751.JPG,0.9998745918273926
+Corn: Cercospora leaf spot Gray leaf spot,519,test/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/1afa65e8-15a9-46d4-b612-e7a7b23b10b5___RS_GLSp 7326.JPG,0.9992297887802124
+Corn: Common rust,1248,test/Corn_(maize)___Common_rust_/RS_Rust 1688.JPG,0.9996089339256288
+Corn: Northern Leaf Blight,798,test/Corn_(maize)___Northern_Leaf_Blight/b7cbd856-9fad-43a3-9b98-64b7b31c0f76___RS_NLB 4065.JPG,0.9999316930770874
+Corn: healthy,1979,test/Corn_(maize)___healthy/466155e6-ef86-4024-9c0a-de7ca09a1d07___R.S_HL 7986 copy.jpg,0.9999980926513672
